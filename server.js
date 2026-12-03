@@ -82,6 +82,6 @@ app.post('/penalize', (req, res) => {
     }
 });
 
-setInterval(swarmScan, 10000);
+setInterval(swarmScan, 20000);
 swarmScan();
 app.listen(PORT, () => console.log("EggHunter Pro running on " + PORT));
