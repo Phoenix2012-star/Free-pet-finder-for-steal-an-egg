@@ -31,7 +31,7 @@ async function swarmScan() {
     lastScanTime = now;
 
     try {
-        const url = "https://games.roblox.com/v1/games/" + STEAL_AN_EGG_UNIVERSE_ID + "/v2/servers?limit=50&sortOrder=Asc";
+        const url = "https://games.roblox.com/v1/games/" + STEAL_AN_EGG_UNIVERSE_ID + "/servers/public?limit=50&sortOrder=Asc";
         console.log("[SWARM] Requesting: " + url);
         
         const response = await axios.get(url, {
