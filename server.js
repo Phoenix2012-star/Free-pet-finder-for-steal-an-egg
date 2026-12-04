@@ -53,8 +53,10 @@ async function swarmScan() {
     try {
         console.log("[SWARM] Scanning Roblox API (/servers/public)...");
         
-        // USE THE /servers/public ENDPOINT
-        const url = `https://apis.roblox.com/games/v1/universes/${STEAL_AN_EGG_UNIVERSE_ID}/servers/public`;
+        // Define the two possible endpoints
+    const endpoints = [
+        `https://apis.roblox.com/games/v1/universes/${STEAL_AN_EGG_UNIVERSE_ID}/servers/public?limit=50&sortOrder=Asc`,
+        `https://games.roblox.com/v1/games/${STEAL_AN_EGG_UNIVERSE_ID}/v2/servers?limit=50&sortOrder=Asc`
         
         const response = await axios.get(url, {
             params: { 
