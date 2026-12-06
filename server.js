@@ -12,7 +12,7 @@ app.use((req, res, next) => {
 });
 
 const PORT = process.env.PORT || 3000;
-const PLACE_ID = '107778070777162';
+const UNIVERSE_ID = '10563114921';
 
 let serverState = new Map();
 let lastScanTime = 0;
@@ -37,7 +37,7 @@ async function swarmScan() {
     if (now - lastScanTime < MIN_SCAN_INTERVAL) return;
     lastScanTime = now;
 
-    const url = `https://games.roblox.com/v1/games/${PLACE_ID}/servers/Public?limit=50&sortOrder=Asc`;
+    const url = `https://games.roblox.com/v1/games/${UNIVERSE_ID}/servers/Public?limit=50&sortOrder=Asc`;
 
     try {
         console.log(`[SWARM] Requesting: ${url}`);
